@@ -23,8 +23,8 @@ These instructions will get you a copy of the project up and running on your loc
   *  In the project folder the Server.py file contains the code for python server.
   *  From the terminal write the following commands to launch the server.
       ```
-      Export FLASK_APP=Server.py
-      Flask run
+      export FLASK_APP=Server.py
+      flask run
       ```
           
      ![](https://raw.githubusercontent.com/ArchitParnami/ScalaML/master/Images/flask.png)
